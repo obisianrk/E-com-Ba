@@ -1,0 +1,66 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*   # Supports .env.local, .env.dev etc.
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor specific files
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+coverage/
+.nyc_output/
+
+# PM2 runtime files (optional)
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Cache
+.cache/
+
+# Uploads (if storing uploaded files locally)
+uploads/
+public/uploads/
+
+# Ignore dump files from MongoDB (if ever generated)
+dump/
+*.bson
+*.json
+*.lock
